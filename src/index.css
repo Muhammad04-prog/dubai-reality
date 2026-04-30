@@ -1,0 +1,63 @@
+:root {
+  --primary-color: #E6B91E;
+  --bg-dark: #1E1E1E;
+  --text-light: #FFFFFF;
+  --text-muted: rgba(255, 255, 255, 0.7);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+  line-height: 1.5;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.3s ease;
+}
+
+.yellow-text {
+  color: var(--primary-color);
+}
+
+.premium-button {
+  background-color: var(--primary-color) !important;
+  color: #000 !important;
+  font-weight: 600 !important;
+  padding: 10px 24px !important;
+  border-radius: 0 !important;
+  text-transform: none !important;
+}
+
+.premium-button:hover {
+  background-color: #f0c32d !important;
+}
+
+.social-icons-vertical {
+  position: fixed;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  z-index: 100;
+}
+
+.social-icons-vertical svg {
+  color: var(--text-light);
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.social-icons-vertical svg:hover {
+  color: var(--primary-color);
+}

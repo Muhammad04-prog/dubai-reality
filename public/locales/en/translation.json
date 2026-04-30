@@ -1,0 +1,108 @@
+{
+  "header": {
+    "buy": "BUY",
+    "blog": "BLOG",
+    "about": "ABOUT",
+    "contact": "CONTACT",
+    "consultation": "Book a consultation",
+    "categories": {
+      "one": "Category number one",
+      "dubai": "Apartments in Dubai",
+      "twentyfive": "Category number twenty five"
+    }
+  },
+  "hero": {
+    "subtitle": "LOREM IPSUM",
+    "title_part1": "Welcome Home",
+    "title_part2": "To",
+    "title_part3": "Luxury",
+    "consultation": "Book a consultation",
+    "prev": "PREV",
+    "next": "NEXT"
+  },
+  "stats": {
+    "01": { "title": "Lorem Ipsum", "desc": "Dolorem upset" },
+    "02": { "title": "Lorem Ipsum", "desc": "Dolorem upset" },
+    "03": { "title": "Lorem Ipsum", "desc": "Dolorem upset" }
+  },
+  "properties": {
+    "featured": "Featured",
+    "properties": "Properties",
+    "p1": { "title": "Luxury Penthouse", "price": "$2,500,000" },
+    "p2": { "title": "Beachfront Villa", "price": "$4,800,000" },
+    "p3": { "title": "Modern Apartment", "price": "$850,000" },
+    "p4": { "title": "Palm Jumeirah Suite", "price": "$1,200,000" }
+  },
+  "expertise": {
+    "label": "Our expertise",
+    "title": "\"The best apartment in Dubai\" we will find your dream",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse nibh massa, euismod ut libero id, blandit posuere augue. Morbi porta volutpat diam egestas ultrices. Phasellus tempus fringilla neque, nec viverra orci tristique vel. In efficitur vehicula magna, varius pellentesque nisl vehicula vel. Aenean vel sem at elit commodo finibus in nec massa. Nulla facilisi. Nulla vestibulum venenatis sollicitudin. Etiam auctor mollis justo eu tincidunt. Aliquam varius varius tortor. Cras id venenatis sem. Quisque ut risus ex. Sed et tempor massa. Praesent at eros hendrerit, congue justo ac, molestie urna. Fusce nec neque vitae dolor dapibus elementum. Maecenas nec orci quis sem condimentum dapibus varius a lorem. Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+  },
+  "quote": {
+    "text": "\"Don't limit yourself. Many people limit themselves to what they think they can do. You can go as far as your mind lets you. What you believe, remember, you can achieve.\"",
+    "author": "Mary Kay Ash"
+  },
+  "about_text": {
+    "col1": "Sed in sem pellentesque, eleifend erat vitae, tincidunt turpis. Pellentesque augue elit, rutrum sit amet commodo vel, porta quis purus. Nullam faucibus, odio eu bibendum auctor, eros dolor aliquet purus, sit amet pellentesque neque est id tortor. In egestas, erat a dapibus dapibus, mi augue ornare lorem, nec pretium ligula purus nec tellus. Aenean a scelerisque nisl. Nullam pretium fermentum nunc, feugiat placerat urna rutrum eget. Nullam mattis justo consequat risus. Donec imperdiet enim id efficitur pharetra. Nam sollicitudin at est eget auctor. Ut sed ante quis nulla tincidunt auctor. Quisque accumsan pretium tincidunt. Etiam viverra ultrices est vitae suscipit. Pellentesque elementum purus non nisl pharetra consequat. Nunc in venenatis orci.",
+    "col2": "Vivamus non diam vel lorem efficitur mattis in gravida ante. Ut ullamcorper dapibus ante, eu tincidunt orci feugiat vel. Curabitur eget lectus lectus. Pellentesque malesuada, felis at accumsan interdum, nisl mi fermentum est, eu suscipit dui lorem a dui. Aliquam rhoncus risus in leo vestibulum efficitur. Suspendisse tortor quam, faucibus a lacinia a, bibendum vitae quam. Suspendisse et metus et orci rutrum dictum eu eu nibh. Suspendisse blandit in diam in rhoncus. Nam volutpat hendrerit enim, sed aliquet quam gravida at. Nullam dictum sagittis nisl, eu porta sem mollis eu. Nulla faucibus sed ipsum sed sodales. Curabitur varius iaculis felis, in aliquet sem suscipit quis. Ut vulputate, magna ac bibendum elementum, nulla magna tincidunt urna, a venenatis dolor arcu sed leo."
+  },
+  "articles": {
+    "title": "Useful articles",
+    "view_all": "View all articles",
+    "date": "Jule 03, 2022",
+    "item_title": "Discover Architecture",
+    "item_desc": "Projects for many large domestic and foreign corporations, enterprises in many elds such",
+    "learn_more": "Learn more"
+  },
+  "testimonials": {
+    "p1": {
+      "name": "Paul",
+      "role": "Owner in Paul.com",
+      "text": "Projects for many large domestic and foreign corporations, enterprises in many elds such as nance, banking, F&B, education, communication."
+    },
+    "p2": {
+      "name": "Robert",
+      "role": "Founder in Apple Inc.",
+      "text": "Founded in 2007, Sparch is specializing in providing innovative services such as website design, brand identity and marketing."
+    }
+  },
+  "faq": {
+    "title": "FAQ",
+    "q1": "The largest and oldest Quotations Page on the Web with about 30 categories",
+    "q2": "A huge collection of inspirational quotes, thoughts of greatest minds in history",
+    "q3": "Quotations from the great works of literature",
+    "q4": "Read quotes and sayings from famous people in history",
+    "q5": "Collected quotes from Albert Einstein"
+  },
+  "article": {
+    "tag": "Rent",
+    "title": "Furnished Apartments",
+    "title_accent": "in Dubai",
+    "text1": "This response is important for our ability to learn from mistakes, but it also gives rise to self-criticism, because it is part of the threat-protection system. In other words, what keeps us safe can go too far, and keep us too safe. In fact it can trigger self-censoring.",
+    "text2": "One touch of a red-hot stove is usually all we need to avoid that kind of discomfort in the future. The same is true as we experience the emotional sensation of stress from our first instances of social rejection or ridicule. We quickly learn to fear and thus automatically avoid potentially stressful situations of all kinds, including the most common of all:",
+    "methods_title": "Methods for Everyone",
+    "methods_text1": "Everything along the way, to and from, fascinated her: every pebble, ant, stick, leaf, blade of grass, and crack in the sidewalk was something to be picked up, looked at, tasted, smelled, and shaken. Everything was interesting to her. She knew nothing. I knew everything...been there, done that. She was in the moment, I was in the past. She was mindful. I was mindless.",
+    "methods_text2": "One touch of a red-hot stove is usually all we need to avoid that kind of discomfort in the future. The same is true as we experience the emotional sensation of stress from our first instances of social rejection or ridicule. We quickly learn to fear and thus automatically avoid potentially stressful situations of all kinds, including the most common of all: making mistakes.",
+    "quote": "Our greatest weakness lies in giving up. The most certain way to succeed is always to try just one more time. emotional sensation of stress from our firs",
+    "author": "Paul",
+    "role": "Elite Author"
+  },
+  "contact": {
+    "question": "Do you have any questions?",
+    "title": "Contact us",
+    "placeholder": "Enter your mail",
+    "button": "Send"
+  },
+  "footer": {
+    "buy": "Buy",
+    "services": "Services",
+    "information": "Information",
+    "about_company": "About company",
+    "contact": "Contact",
+    "address": "964 Worthington Drive Dubai, UAE",
+    "email": "dubairealty@mail.com",
+    "button": "Book a consultation",
+    "copyright": "Copyright © 2022 Dubai Realty",
+    "rights": "© 2026 DubaiRealty. All rights reserved."
+  }
+}
